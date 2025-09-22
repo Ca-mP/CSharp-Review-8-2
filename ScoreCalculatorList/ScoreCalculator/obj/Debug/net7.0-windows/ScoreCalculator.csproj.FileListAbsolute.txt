@@ -1,0 +1,16 @@
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.exe
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.deps.json
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.runtimeconfig.json
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.dll
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.pdb
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.Form1.resources
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.csproj.GenerateResource.cache
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.GeneratedMSBuildEditorConfig.editorconfig
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.AssemblyInfoInputs.cache
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.AssemblyInfo.cs
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.csproj.CoreCompileInputs.cache
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.dll
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\refint\ScoreCalculator.dll
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.pdb
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.genruntimeconfig.cache
+H:\Review Exercises\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ref\ScoreCalculator.dll
